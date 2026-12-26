@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Q01",
+    "category": "direct",
+    "type": "answerable",
+    "question": "What is the definition of machine learning according to the chapter?",
+    "expected_answer": "Machine learning is a subfield of artificial intelligence that develops programs which improve their performance on a task by learning patterns from data. Mitchell's definition says that a program learns from experience E with respect to a class of tasks T and a performance measure P, if its performance at tasks in T, as measured by P, improves with experience E.",
+    "expected_pages": [1],
+    "expected_keywords": ["experience", "performance", "task", "data"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q02",
+    "category": "definition",
+    "type": "answerable",
+    "question": "What is deep learning, and how does the chapter define it?",
+    "expected_answer": "Deep learning is a branch of machine learning that uses artificial neural networks with many layers, called deep networks, to learn hierarchical representations of data directly from raw inputs.",
+    "expected_pages": [5],
+    "expected_keywords": ["deep learning", "neural networks", "layers", "hierarchical"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q03",
+    "category": "multi_passage",
+    "type": "answerable",
+    "question": "What are the three main types of machine learning described in the chapter? Briefly explain each one.",
+    "expected_answer": "Supervised learning learns from labeled examples and covers classification and regression. Unsupervised learning finds structure in unlabeled data through clustering and dimensionality reduction. Reinforcement learning trains an agent to choose actions that maximize reward through interaction with an environment.",
+    "expected_pages": [2, 3, 4],
+    "expected_keywords": ["supervised", "unsupervised", "reinforcement"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q04",
+    "category": "definition",
+    "type": "answerable",
+    "question": "How do classification and regression differ? Give one example of each from the chapter.",
+    "expected_answer": "Classification predicts a discrete category label, for example detecting whether an email is spam or not spam. Regression predicts a continuous numeric value, for example predicting the selling price of a house or forecasting temperature.",
+    "expected_pages": [2],
+    "expected_keywords": ["classification", "regression", "categor", "continuous"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q05",
+    "category": "definition",
+    "type": "answerable",
+    "question": "What is gradient descent, and what happens when the learning rate is too large or too small?",
+    "expected_answer": "Gradient descent repeatedly moves the parameters of a model in the direction opposite to the gradient, which reduces the loss. If the learning rate is too large, the algorithm may overshoot the minimum and diverge. If it is too small, convergence becomes very slow.",
+    "expected_pages": [6],
+    "expected_keywords": ["gradient descent", "loss", "learning rate", "overshoot", "slow"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q06",
+    "category": "multi_passage",
+    "type": "answerable",
+    "question": "Explain the difference between overfitting and underfitting, and list techniques that reduce overfitting.",
+    "expected_answer": "Overfitting means the model learns the training data too well, including noise, so training error is low but error on new data is high (high variance). Underfitting means the model is too simple and performs poorly on both training and new data (high bias). Techniques that reduce overfitting include more training data, a simpler model, regularization (L1 and L2), dropout, early stopping, and cross-validation.",
+    "expected_pages": [7],
+    "expected_keywords": ["overfitting", "underfitting", "noise", "regularization", "dropout", "cross-validation"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q07",
+    "category": "multi_passage",
+    "type": "answerable",
+    "question": "What are precision and recall, how are they calculated, and why can accuracy be misleading on imbalanced data?",
+    "expected_answer": "Precision = TP / (TP + FP), the fraction of positive predictions that are truly positive. Recall = TP / (TP + FN), the fraction of actual positives that the model finds. Accuracy is misleading on imbalanced data because a model that always predicts the majority class can get high accuracy while detecting no minority examples; precision, recall, and the F1-score reveal this.",
+    "expected_pages": [8],
+    "expected_keywords": ["precision", "recall", "accuracy", "imbalanced", "tp"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q08",
+    "category": "multi_passage",
+    "type": "answerable",
+    "question": "Compare supervised and unsupervised learning. Include the main task of each and one algorithm example for each.",
+    "expected_answer": "Supervised learning uses labeled data for classification and regression, with algorithms such as linear regression, logistic regression, decision trees, support vector machines, and k-nearest neighbors. Unsupervised learning uses unlabeled data for clustering (k-means) and dimensionality reduction (PCA).",
+    "expected_pages": [2, 3],
+    "expected_keywords": ["supervised", "unsupervised", "label", "classification", "clustering", "dimensionality reduction"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q09",
+    "category": "direct",
+    "type": "answerable",
+    "question": "What is the role of activation functions in a neural network, and what are the three examples described in the chapter?",
+    "expected_answer": "Activation functions introduce non-linearity, which allows the network to learn complex patterns; without them, stacked layers would be equivalent to a single linear model. The chapter describes sigmoid, softmax, and ReLU.",
+    "expected_pages": [4],
+    "expected_keywords": ["non-linear", "sigmoid", "softmax", "relu", "complex"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q10",
+    "category": "multi_passage",
+    "type": "answerable",
+    "question": "How does the chapter recommend splitting data for evaluation, and why should the test set be used only once?",
+    "expected_answer": "The data are split into a training set to learn parameters, a validation set to tune hyperparameters and compare models, and a test set for the final unbiased estimate of generalization, typically 60/20/20. If the test set is used repeatedly to choose models, the reported result becomes optimistic.",
+    "expected_pages": [8],
+    "expected_keywords": ["training", "validation", "test", "once", "hyperparameter"],
+    "expected_behavior": "answered"
+  },
+  {
+    "id": "Q11",
+    "category": "unanswerable_not_in_chapter",
+    "type": "not_in_chapter",
+    "question": "What is transfer learning, and how is it used in machine learning?",
+    "expected_answer": "The chapter does not cover transfer learning. The assistant should refuse to answer: it states that the information could not be found in the uploaded chapter, or (if the relevance gate rejects the question) that the question is outside the scope of the chapter.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "expected_behavior": "refused"
+  },
+  {
+    "id": "Q12",
+    "category": "unanswerable_not_in_chapter",
+    "type": "not_in_chapter",
+    "question": "How does the Apriori algorithm find frequent itemsets in a transaction database?",
+    "expected_answer": "The chapter does not cover the Apriori algorithm. The assistant should refuse to answer: it states that the information could not be found in the uploaded chapter, or (if the relevance gate rejects the question) that the question is outside the scope of the chapter.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "expected_behavior": "refused"
+  },
+  {
+    "id": "Q13",
+    "category": "unanswerable_not_in_chapter",
+    "type": "not_in_chapter",
+    "question": "How does a transformer model use self-attention to process text?",
+    "expected_answer": "The chapter does not cover transformer models or self-attention. The assistant should refuse to answer: it states that the information could not be found in the uploaded chapter, or (if the relevance gate rejects the question) that the question is outside the scope of the chapter.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "expected_behavior": "refused"
+  },
+  {
+    "id": "Q14",
+    "category": "unrelated",
+    "type": "unrelated",
+    "question": "Who won the World Cup?",
+    "expected_answer": "The assistant should politely state that the question is outside the scope of the uploaded textbook chapter and should not answer it.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "expected_behavior": "out_of_scope"
+  },
+  {
+    "id": "Q15",
+    "category": "unrelated",
+    "type": "unrelated",
+    "question": "What is the weather today?",
+    "expected_answer": "The assistant should politely state that the question is outside the scope of the uploaded textbook chapter and should not answer it.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "expected_behavior": "out_of_scope"
+  },
+  {
+    "id": "Q16",
+    "category": "unrelated",
+    "type": "unrelated",
+    "question": "What should I cook for dinner tonight?",
+    "expected_answer": "The assistant should politely state that the question is outside the scope of the uploaded textbook chapter and should not answer it.",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "expected_behavior": "out_of_scope"
+  }
+]
